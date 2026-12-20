@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أستاذ سامح رمضان — إنجليزي ثانوي | احجز مكانك</title>
+<meta name="description" content="حصص إنجليزي لطلاب الثانوي مع أستاذ سامح رمضان في سنتر ببا. الحصة بـ 150 جنيه، واحجز مكانك أونلاين في دقيقة.">
+<meta name="theme-color" content="#0a0b14">
+<meta property="og:type" content="website">
+<meta property="og:title" content="أستاذ سامح رمضان — إنجليزي ثانوي">
+<meta property="og:description" content="حصص إنجليزي لطلاب الثانوي في سنتر ببا. 150 جنيه للحصة، والحجز أونلاين.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">SR</span>
+      <span class="brand-text">
+        <strong>أ. سامح رمضان</strong>
+        <small>English · ثانوي</small>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="#groups">المجموعات</a>
+      <a href="#how">طريقة الحجز</a>
+      <a href="#place">المكان</a>
+    </nav>
+    <a class="btn btn-grad btn-sm" href="#book">احجز مكانك</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-grid-lines" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> الحجز مفتوح لمجموعات الثانوي</p>
+        <h1>إنجليزي <span class="grad-text">بيتفهم</span><br>من أول مرة</h1>
+        <p class="lead">
+          حصص إنجليزي لطلاب الثانوي في سنتر ببا. شرح مبسط، تدريب على الامتحان،
+          ومجموعات مقسمة حسب الصف. الحصة بـ <strong>150 جنيه</strong>.
+        </p>
+        <div class="chips">
+          <span class="chip chip-hot"><b>150</b> جنيه للحصة</span>
+          <span class="chip">أولى · تانية · تالتة ثانوي</span>
+          <span class="chip">سنتر ببا</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-grad" href="#book">احجز مكانك الآن</a>
+          <a class="btn btn-glass" href="#groups">شوف المجموعات</a>
+        </div>
+        <p class="hero-seats" id="heroSeats">بيتم تحميل الأماكن المتاحة…</p>
+      </div>
+
+      <aside class="hero-card" aria-label="ملخص سريع">
+        <div class="ticket">
+          <div class="ticket-top">
+            <span class="ticket-label">سعر الحصة</span>
+            <span class="ticket-live"><i aria-hidden="true"></i> متاح</span>
+          </div>
+          <div class="ticket-price"><span class="num">150</span><span class="cur">جنيه</span></div>
+          <ul class="ticket-list">
+            <li>مجموعة لكل صف دراسي</li>
+            <li>أماكن محدودة لكل مجموعة</li>
+            <li>الحجز بيتأكد من الأستاذ</li>
+          </ul>
+          <a class="ticket-cta" href="#book">احجز مكانك <span aria-hidden="true">←</span></a>
+        </div>
+        <div class="float-badge float-a">حصص ثانوي</div>
+        <div class="float-badge float-b">مجموعات</div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>ENGLISH</span><i>•</i><span>ثانوي</span><i>•</i><span>حجز أونلاين</span><i>•</i><span>150 جنيه</span><i>•</i><span>سنتر ببا</span><i>•</i>
+      <span>ENGLISH</span><i>•</i><span>ثانوي</span><i>•</i><span>حجز أونلاين</span><i>•</i><span>150 جنيه</span><i>•</i><span>سنتر ببا</span><i>•</i>
+      <span>ENGLISH</span><i>•</i><span>ثانوي</span><i>•</i><span>حجز أونلاين</span><i>•</i><span>150 جنيه</span><i>•</i><span>سنتر ببا</span><i>•</i>
+    </div>
+  </div>
+
+  <section class="section" id="groups">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">المجموعات</span>
+        <h2>اختار صفك و<em>احجز مكانك</em></h2>
+        <p>كل مجموعة ليها ميعادها، وعدد الأماكن بيتحدث لوحده أول ما حد يحجز.</p>
+      </div>
+      <div class="groups" id="groupsList" aria-live="polite">
+        <div class="skeleton">بيتم تحميل المجموعات…</div>
+      </div>
+      <p class="note" id="groupsNote" hidden></p>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker kicker-light">طريقة الحجز</span>
+        <h2>تلات خطوات <em>وبس</em></h2>
+        <p>من غير مكالمات ولا لف ودوران.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step-num">01</span>
+          <h3>اختار المجموعة</h3>
+          <p>شوف الصف والميعاد والأماكن الفاضية في كل مجموعة.</p>
+        </li>
+        <li>
+          <span class="step-num">02</span>
+          <h3>اكتب اسمك ورقمك</h3>
+          <p>اسمك ورقم موبايلك بس، والحجز بيتسجل على طول.</p>
+        </li>
+        <li>
+          <span class="step-num">03</span>
+          <h3>استنى التأكيد</h3>
+          <p>الأستاذ يراجع الحجز ويأكده، ولو فيه تغيير هيكلمك.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="book">
+    <div class="wrap book-grid">
+      <div class="book-copy">
+        <span class="kicker">الحجز</span>
+        <h2>مكانك محجوز <em>في دقيقة</em></h2>
+        <p>
+          املأ البيانات وهنحفظ لك مكان في المجموعة. المجموعة لما تتم، الحجز بيقفل لوحده،
+          ومش هتقدر تحجز مرتين بنفس الرقم في نفس المجموعة.
+        </p>
+        <ul class="checklist">
+          <li>الحصة بـ 150 جنيه</li>
+          <li>الدفع في السنتر</li>
+          <li>الحجز بيتأكد من الأستاذ</li>
+        </ul>
+      </div>
+
+      <div class="form-card">
+        <form id="bookingForm" novalidate>
+          <div class="field">
+            <label for="name">الاسم بالكامل</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="مثال: محمد أحمد" required>
+          </div>
+          <div class="field">
+            <label for="phone">رقم الموبايل</label>
+            <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="01xxxxxxxxx" required>
+          </div>
+          <div class="field">
+            <label for="group">المجموعة</label>
+            <select id="group" name="group" required>
+              <option value="">اختار المجموعة</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="note">ملاحظات (اختياري)</label>
+            <textarea id="note" name="note" rows="2" placeholder="أي حاجة تحب تقولها للأستاذ"></textarea>
+          </div>
+
+          <p class="form-error" id="formError" role="alert"></p>
+
+          <button class="btn btn-grad btn-block" id="submitBtn" type="submit">تأكيد الحجز</button>
+          <p class="form-fine">بياناتك بتتسجل عند الأستاذ بس.</p>
+        </form>
+
+        <div class="success" id="successPanel" hidden>
+          <div class="success-mark" aria-hidden="true">✓</div>
+          <h3>تم تسجيل حجزك</h3>
+          <p id="successSummary"></p>
+          <p class="success-note">الحجز محتاج تأكيد من الأستاذ. لو حصل تغيير، هيتواصل معاك على الرقم اللي كتبته.</p>
+          <button class="btn btn-ghost" id="againBtn" type="button">حجز تاني</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft" id="place">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">المكان والتواصل</span>
+        <h2>السنتر في <em>ببا</em></h2>
+      </div>
+      <div class="place-grid">
+        <div class="place-card">
+          <div class="place-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+          <h3>العنوان</h3>
+          <p class="place-value" id="placeAddress">ببا — العنوان التفصيلي هيتضاف قريبًا</p>
+          <p class="note">السنتر في ببا. الشارع أو العلامة المميزة لسه مش متسجلين، وهيتكتبوا هنا أول ما الأستاذ يبعتهم.</p>
+        </div>
+        <div class="place-card">
+          <div class="place-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.4A8 8 0 1 1 21 12z"/></svg></div>
+          <h3>التواصل</h3>
+          <p class="place-value" id="placePhone">رقم التواصل — هيتضاف قريبًا</p>
+          <p class="note">الحجز من الموقع مش محتاج مكالمة. رقم التواصل هيتضاف قريبًا.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">SR</span>
+      <div>
+        <strong>أ. سامح رمضان</strong>
+        <small>حصص إنجليزي — ثانوي · ببا</small>
+      </div>
+    </div>
+    <p class="footer-note">© <span id="year">2026</span> أستاذ سامح رمضان. العنوان التفصيلي ورقم التواصل هيتضافوا قريبًا.</p>
+    <a class="footer-admin" href="admin.html">لوحة الأستاذ</a>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

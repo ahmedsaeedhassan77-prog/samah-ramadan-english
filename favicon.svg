@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SR">
+  <rect width="64" height="64" rx="15" fill="#0e1729"/>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="none" stroke="#c8912f" stroke-opacity=".45"/>
+  <text x="32" y="41" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" letter-spacing="1" fill="#f0cd85">SR</text>
+</svg>
